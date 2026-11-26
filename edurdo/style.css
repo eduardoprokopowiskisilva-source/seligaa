@@ -1,0 +1,57 @@
+/* 1. Reset universal dos espaçamentos padrões do navegador */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. Estrutura flexível da página para fixar o rodapé na parte inferior */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f5f2f2;
+}
+
+/* 3. Área central expansível que ocupa todo o espaço disponível */
+main {
+    flex: 1;
+}
+
+/* 4. Estilização do cabeçalho flexível */
+.cabecalho {
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #7E3E1C;
+}
+
+/* Título do cabeçalho com cor destacada e tamanho ajustado */
+h1 {
+    color: #fff;
+    font-size: 24px;
+}
+
+/* Link de navegação sem a linha sublinhada e com texto em branco */
+.cabecalho-link {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* 5. Definição do tamanho fixo dos cartões de estudo */
+.cartao {
+    width: 260px;
+    height: 200px;
+}
+
+/* Ajuste das imagens para preencher a largura do cartão */
+.cartao-imagem {
+    width: 100%;
+}
+
+/* 6. Estilização do rodapé mantendo o padrão visual e de espaçamento do cabeçalho */
+footer {
+    background-color: #7E3E1C;
+    padding: 15px 25px;
+    color: #fff;
+}
